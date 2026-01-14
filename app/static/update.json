@@ -1,0 +1,10 @@
+{
+  "app_name": "Tekvance Operator",
+  "latest_version": "1.0.4",
+  "changelog": "Исправлены ошибки логики загрузки и улучшена стабильность при обновлении.",
+  "release_date": "2025-11-08",
+  "download_url": "https://fcf6f774c60e.ngrok-free.app/static/builds/app_1.0.4.exe",
+  "sha256": "cbe78425b50a49ac1eeae01efb9f0b3eda3f222fcdc1ed078045cac18902fb44",
+  "size_bytes": 37324717
+}
+

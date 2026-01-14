@@ -1,0 +1,13 @@
+[project]
+name = "updater-api"
+version = "0.1.0"
+description = "HTTP backend for exe updater"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.121.0",
+    "loguru>=0.7.3",
+    "pydantic-settings>=2.11.0",
+    "python-multipart>=0.0.20",
+    "uvicorn[standard]>=0.38.0",
+]
